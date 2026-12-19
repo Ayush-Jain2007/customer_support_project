@@ -1,0 +1,61 @@
+ticket_id,customer_email,status,priority,created_at,subject,source_file,ingested_at
+TKT1001,aarav@gmail.com,open,low,2026-12-01,Login issue,tickets_raw.csv,2026-12-19 12:50:56
+TKT1002,riya@gmail.com,closed,medium,02/12/2026,Payment failed,tickets_raw.csv,2026-12-19 12:50:56
+TKT1003,kabir@gmail.com,OPEN,high,"Dec 3, 2026",Refund request,tickets_raw.csv,2026-12-19 12:50:56
+TKT1004,,resolved,urgent,2026-12-04,Unable to reset password,tickets_raw.csv,2026-12-19 12:50:56
+TKT1005,ishaan@gmail.com,open,low,05/12/2026,Order not delivered,tickets_raw.csv,2026-12-19 12:50:56
+TKT1006,  riya@gmail.com  ,closed,medium,"Dec 6, 2026",Account locked,tickets_raw.csv,2026-12-19 12:50:56
+TKT1007,arjun@gmail.com,pending,high,2026-12-07,Wrong item received,tickets_raw.csv,2026-12-19 12:50:56
+TKT1008,sara@gmail.com,CLOSED,urgent,08/12/2026,Subscription cancellation,tickets_raw.csv,2026-12-19 12:50:56
+TKT1009,dev@gmail.com,open,,"Dec 9, 2026",App keeps crashing,tickets_raw.csv,2026-12-19 12:50:56
+TKT1010,priya@gmail.com,closed,medium,2026-12-10,Invoice not received,tickets_raw.csv,2026-12-19 12:50:56
+TKT1011,rahul@gmail.com, pending ,high,11/12/2026,Delivery delayed,tickets_raw.csv,2026-12-19 12:50:56
+TKT1012,neha@gmail.com,resolved,urgent,"Dec 12, 2026",Payment charged twice,tickets_raw.csv,2026-12-19 12:50:56
+TKT1013,rohan@gmail.com,open,low,,Unable to update profile,tickets_raw.csv,2026-12-19 12:50:56
+TKT1014,simran@gmail.com,closed,medium,14/12/2026,Website loading slowly,tickets_raw.csv,2026-12-19 12:50:56
+TKT1015,aditya@gmail.com,pending,HIGH,"Dec 15, 2026",Refund not received,tickets_raw.csv,2026-12-19 12:50:56
+TKT1016,kavya@gmail.com,resolved,urgent,2026-12-16,Incorrect billing amount,tickets_raw.csv,2026-12-19 12:50:56
+TKT1017,varun@gmail.com,open,low,17/12/2026,OTP not received,tickets_raw.csv,2026-12-19 12:50:56
+TKT1018,isha@gmail.com,closed,medium,"Dec 18, 2026",Account verification issue,tickets_raw.csv,2026-12-19 12:50:56
+TKT1019,manav@gmail.com,pending,high,2026-12-19,  Product damaged  ,tickets_raw.csv,2026-12-19 12:50:56
+TKT1020,tanya@gmail.com,resolved,urgent,20/12/2026,Unable to track order,tickets_raw.csv,2026-12-19 12:50:56
+TKT1021,aarav@gmail.com,Pending,low,"Dec 21, 2026",Login issue,tickets_raw.csv,2026-12-19 12:50:56
+TKT1022,riya@gmail.com,closed,medium,2026-12-22,Payment failed,tickets_raw.csv,2026-12-19 12:50:56
+TKT1023,kabir@gmail.com,pending,high,23/12/2026,Refund request,tickets_raw.csv,2026-12-19 12:50:56
+TKT1024,ananya@gmail.com,resolved,urgent,"Dec 24, 2026",Unable to reset password,tickets_raw.csv,2026-12-19 12:50:56
+TKT1025,ishaan@gmail.com,open,low,2026-12-25,Order not delivered,tickets_raw.csv,2026-12-19 12:50:56
+TKT1026,meera@gmail.com,closed,medium,26/12/2026,,tickets_raw.csv,2026-12-19 12:50:56
+TKT1027,arjun@gmail.com,pending,high,"Dec 27, 2026",Wrong item received,tickets_raw.csv,2026-12-19 12:50:56
+TKT1028,sara@gmail.com,resolved,urgent,2026-12-28,Subscription cancellation,tickets_raw.csv,2026-12-19 12:50:56
+TKT1029,dev@gmail.com,open,low,01/12/2026,App keeps crashing,tickets_raw.csv,2026-12-19 12:50:56
+TKT1030,priya@gmail.com,closed,medium,"Dec 2, 2026",Invoice not received,tickets_raw.csv,2026-12-19 12:50:56
+TKT1031,rahul@gmail.com,pending,high,not-a-date,Delivery delayed,tickets_raw.csv,2026-12-19 12:50:56
+TKT1032,neha@gmail.com,resolved,urgent,04/12/2026,Payment charged twice,tickets_raw.csv,2026-12-19 12:50:56
+TKT1033,rohan@gmail.com,open,low,"Dec 5, 2026",Unable to update profile,tickets_raw.csv,2026-12-19 12:50:56
+TKT1034,simran@gmail.com,closed,medium,2026-12-06,Website loading slowly,tickets_raw.csv,2026-12-19 12:50:56
+TKT1035,aditya@gmail.com,pending,high,07/12/2026,Refund not received,tickets_raw.csv,2026-12-19 12:50:56
+TKT1036,kavya@gmail.com,resolved,urgent,32/15/2026,Incorrect billing amount,tickets_raw.csv,2026-12-19 12:50:56
+TKT1037,varun@gmail.com,open,low,2026-12-09,OTP not received,tickets_raw.csv,2026-12-19 12:50:56
+TKT1038,isha@gmail.com,closed,medium,10/12/2026,Account verification issue,tickets_raw.csv,2026-12-19 12:50:56
+TKT1039,manav@gmail.com,pending,high,"Dec 11, 2026",Product damaged,tickets_raw.csv,2026-12-19 12:50:56
+TKT1040,tanya@gmail.com,resolved,urgent,2026-12-12,Unable to track order,tickets_raw.csv,2026-12-19 12:50:56
+TKT1006,aarav@gmail.com,open,low,13/12/2026,Login issue,tickets_raw.csv,2026-12-19 12:50:56
+TKT1042,riya@gmail.com,closed,medium,"Dec 14, 2026",Payment failed,tickets_raw.csv,2026-12-19 12:50:56
+TKT1043,kabir@gmail.com,pending,high,2026-12-15,Refund request,tickets_raw.csv,2026-12-19 12:50:56
+TKT1044,ananya@gmail.com,resolved,urgent,16/12/2026,Unable to reset password,tickets_raw.csv,2026-12-19 12:50:56
+TKT1045,ishaan@gmail.com,open,low,"Dec 17, 2026",Order not delivered,tickets_raw.csv,2026-12-19 12:50:56
+TKT1046,meera@gmail.com,closed,medium,2026-12-18,Account locked,tickets_raw.csv,2026-12-19 12:50:56
+TKT1047,arjun@gmail.com,pending,high,19/12/2026,Wrong item received,tickets_raw.csv,2026-12-19 12:50:56
+TKT1048,sara@gmail.com,resolved,urgent,"Dec 20, 2026",Subscription cancellation,tickets_raw.csv,2026-12-19 12:50:56
+TKT1049,dev@gmail.com,open,low,2026-12-21,App keeps crashing,tickets_raw.csv,2026-12-19 12:50:56
+TKT1050,priya@gmail.com,closed,medium,22/12/2026,Invoice not received,tickets_raw.csv,2026-12-19 12:50:56
+TKT1016,rahul@gmail.com,pending,high,"Dec 23, 2026",Delivery delayed,tickets_raw.csv,2026-12-19 12:50:56
+TKT1052,neha@gmail.com,resolved,urgent,2026-12-24,Payment charged twice,tickets_raw.csv,2026-12-19 12:50:56
+TKT1053,rohan@gmail.com,open,low,25/12/2026,Unable to update profile,tickets_raw.csv,2026-12-19 12:50:56
+TKT1054,simran@gmail.com,closed,medium,"Dec 26, 2026",Website loading slowly,tickets_raw.csv,2026-12-19 12:50:56
+TKT1055,aditya@gmail.com,pending,high,2026-12-27,Refund not received,tickets_raw.csv,2026-12-19 12:50:56
+TKT1056,kavya@gmail.com,resolved,urgent,28/12/2026,Incorrect billing amount,tickets_raw.csv,2026-12-19 12:50:56
+TKT1057,varun@gmail.com,open,low,"Dec 1, 2026",OTP not received,tickets_raw.csv,2026-12-19 12:50:56
+TKT1058,isha@gmail.com,closed,medium,2026-12-02,Account verification issue,tickets_raw.csv,2026-12-19 12:50:56
+TKT1059,manav@gmail.com,pending,high,03/12/2026,Product damaged,tickets_raw.csv,2026-12-19 12:50:56
+TKT1060,tanya@gmail.com,resolved,urgent,"Dec 4, 2026",Unable to track order,tickets_raw.csv,2026-12-19 12:50:56
