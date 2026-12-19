@@ -1,0 +1,11 @@
+# VS Code settings
+.vscode/
+
+# Temporary Python files
+tempCodeRunnerFile.py
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
